@@ -1,0 +1,180 @@
+body {
+  /* background: rgba(0, 128, 0, 0.3) */
+  background-image: url("apple.jpeg");
+    /* background-repeat: repeat-x; */
+    background-color: #ffffff;
+    background-repeat: no-repeat;
+      background-position: right top;
+      background-attachment: fixed;
+      /* Gre
+  opacity: 2;
+  /* same as #ffcc99 */
+}
+.second{
+  color: rgb(139, 139, 151);
+}
+#second{
+  color: bisque;
+}
+h1{
+  color: brown;
+}
+.introcss{
+  color:blueviolet
+}
+.cssclass{
+  color:rebeccapurple
+}
+#cssclass{
+  color:rgb(67, 186, 186)
+}
+.external{
+  color:rgb(84, 27, 38)
+}
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+table {
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande';
+  border-collapse: collapse;
+  width: 100%;
+}
+
+  tr:nth-child(even) {
+      background-color: #D6EEEE; }
+tr,th,td{
+  border: 2px solid #000000;
+  padding: 12px;
+  background-color: #4a4649;
+  font-style: bold;
+  border-style: dotted;
+  text-align: left;
+  border-radius: 5px;
+}
+.one{
+   width: 45%;
+   background-color: rgb(129, 155, 155);
+
+}
+tr{
+  color:white;
+  
+}
+.second{
+  width: 15%;
+  text-align: center;
+  color: #000000;
+    background-color: rgb(175, 122, 122)
+}
+.third{
+  width: 35%;
+  text-align: right;
+    background-color: rgb(41, 139, 139)
+}
+.fourth{
+  width: 20%;
+    background-color: rgb(180, 196, 196)
+}
+.header{
+  color:#ffffff;
+  background-color: rgb(4, 1, 1);
+  width: 100%;
+}
+
+.border{
+  border: 2px solid black;
+  padding: 10px;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  gap: 100px;
+  width: 45%;
+  border-radius: 20px;
+}
+
+p.dotted {
+  border-style: dotted;
+}
+
+p.dashed {
+  border-style: dashed;
+}
+
+p.solid {
+  border-style: solid;
+}
+
+p.double {
+  border-style: double;
+}
+
+p.groove {
+  border-style: groove;
+  border-width: 25px;
+  border-top-style: dotted;
+    border-right-style: solid;
+    border-bottom-style: dotted;
+    border-left-style: solid;
+}
+
+p.ridge {
+  border-style: ridge;
+}
+
+p.inset {
+  border-style: inset;
+}
+
+p.outset {
+  border-style: outset;
+}
+
+p.none {
+  border-style: none;
+}
+
+p.hidden {
+  border-style: hidden;
+ 
+}
+
+p.mix {
+  border-style: dotted dashed solid double;
+}
+
+.margin{
+  border: 2px solid black;
+  margin: 30px;
+  padding: 30px;
+  margin-top: 10px;
+  padding-top: 10px;
+  margin-left:0;
+  padding-bottom: 10px;
+}
+.height{
+  height: 50px;
+    width: 100%;
+  border: 2px solid black;
+  /* margin:30px;
+  padding: 30px;
+  margin-left: 0;
+  padding-left: 60px; */
+}
+.form{
+  width: 240px;
+  border: 2px solid black;
+  align-items: center;
+  margin:30px;
+  padding:30px;
+  border: none;
+  padding-left: 1px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-image: url('mod.avif');
+}
+.name{
+  margin-top: 10px;
+  font-family: 'Times New Roman', Times, serif;
+}
+

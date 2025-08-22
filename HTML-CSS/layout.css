@@ -1,0 +1,95 @@
+#nav{
+  width: 100%;
+}
+.navbar-brand{
+  margin-left: 10px;
+}
+.btn1 {
+  width: 200px;
+  /* adjust width as needed */
+  height: 50px;
+  /* adjust height as needed */
+  /* optional for better appearance */
+  font-size: 16px;
+  padding: 8px 12px;
+ 
+}
+.thin-search-icon {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 100,
+    'GRAD' 0,
+    'opsz' 24;
+  font-size: 24px;
+  color: #333;
+}
+
+.search-wrapper {
+  width: 100%;
+  max-width: 800px;
+  padding: 0 1rem;
+}
+
+.search-box {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-bottom: 0.5rem;
+}
+
+.search-box::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 0.5px;
+    /* 👈 Thin border line */
+  width: 100%;
+  background-color: green;
+  animation: borderColorAnim 1s infinite alternate;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1.1rem;
+
+  background-color: transparent;
+  z-index: 1;
+}
+
+@keyframes borderColorAnim {
+  0% {
+    background-color: green;
+  }
+
+  100% {
+    background-color: blue;
+  }
+}
+
+@media (max-width: 576px) {
+  .search-input {
+    font-size: 1rem;
+  }
+
+  .thin-search-icon {
+    font-size: 20px;
+  }
+}
+.vertical-line {
+  font-size: 2rem;
+  /* Increase height */
+  line-height: 1;
+  /* Control spacing */
+}
+.fixed-img {
+  height: 300px;
+  /* Fixed height for uniformity */
+  object-fit: cover;
+  /* Crop and fill image without distortion */
+  width: 100%;
+  /* Full width of card */
+}
